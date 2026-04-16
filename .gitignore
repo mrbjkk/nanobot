@@ -85,3 +85,7 @@ logs/
 tmp/
 temp/
 *.tmp
+
+# local dev
+docs/ARCHITECTURE_AND_EXTENSION_GUIDE.md
+sync_to_pi.sh
